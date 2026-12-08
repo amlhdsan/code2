@@ -1,9 +1,11 @@
-#include <stdio.h>
+#include <bits/stdc++.h>
+
+using namespace std;
+
 int main() {
-    int a[4] = {1, 2, 3, 5};
-
-    int *p = a, *q = a + 3;
-
-    printf("%d\n", *q - *p); // prints 1
+    const char *names[] = {"Floyd", "Dijkstra", "Bellman-Ford", "SPFA"};
+for(int i = 0; i < 4; ++i) {
+    printf("%s\n", names[i]);
+}
     return 0;
 }
