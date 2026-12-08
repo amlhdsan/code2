@@ -31,7 +31,7 @@ int main(void) {
         for (int c = 0; c < n; ++c) {
             if (!flg[c]) {
                 if (cnt == idx) {
-                    putchar('a' + c);
+                    putchar('myb' + c);
                     flg[c] = 1;
                     break;
                 }

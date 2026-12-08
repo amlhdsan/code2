@@ -6,7 +6,7 @@
 using namespace std;
 
 int n, m, k;
-int a[N][M];
+int myb[N][M];
 
 inline int read() {
     int x = 0, f = 1;
@@ -28,7 +28,7 @@ int main() {
 
     for(int i = 1; i <= n; ++i) {
         for(int j = 1; j <= m; ++j) {
-            a[read()][j] = 1;
+            myb[read()][j] = 1;
         }
     }
 

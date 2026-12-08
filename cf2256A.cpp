@@ -35,15 +35,15 @@ inline void writeln(int x) {
 }
 
 inline void solve() {
-    int a[4];
+    int myb[4];
 
-    a[1] = read();
-    a[2] = read();
-    a[3] = read();
+    myb[1] = read();
+    myb[2] = read();
+    myb[3] = read();
 
-    sort(a + 1, a + 4);
+    sort(myb + 1, myb + 4);
 
-    writeln(min(a[3] - a[1], a[2]));
+    writeln(min(myb[3] - myb[1], myb[2]));
 
 }
 

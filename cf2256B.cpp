@@ -35,23 +35,23 @@ inline void writeln(ll x){
 }
 
 ll calc(string s){
-    ll a=1,b=1;
+    ll myb=1,b=1;
     for(char c:s){
         ll x=0,y=0;
         if(c=='0'){
             x=b;
         }
         else if(c=='1'){
-            y=a;
+            y=myb;
         }
         else{
             x=b;
-            y=a;
+            y=myb;
         }
-        a=x%mod;
+        myb=x%mod;
         b=y%mod;
     }
-    return (a+b)%mod;
+    return (myb+b)%mod;
 }
 
 inline void tobe() {
@@ -64,12 +64,12 @@ int main(){
         int n=read();
         string s;
         cin>>s;
-        string a,b;
+        string myb,b;
         for(int i=0;i<n;i++){
             if(i&1)b+=s[i];
-            else a+=s[i];
+            else myb+=s[i];
         }
-        writeln(calc(a)*calc(b)%mod);
+        writeln(calc(myb)*calc(b)%mod);
     }
     return 0;
 }

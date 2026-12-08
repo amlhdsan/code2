@@ -48,7 +48,7 @@ IL void write(ll x) {
     putchar(x % 10 + '0');
 }
 
-int a[N];
+int myb[N];
 int c[N];
 
 class DreamData {
@@ -112,9 +112,9 @@ int main() {
     int mmyb = 0;
     
     for(RE int i = 1; i <= n; ++i) {
-        a[i] = read();
-        mmyb = max(mmyb, a[i]);
-        c[a[i]]++;
+        myb[i] = read();
+        mmyb = max(mmyb, myb[i]);
+        c[myb[i]]++;
     }
     
     if(mmyb < 2 * k + 1) {

@@ -9,7 +9,7 @@
 using namespace std;
 
 int n, m;
-int a[N];
+int myb[N];
 int tree[N << 2];
 int lazy[N << 2];
 int siz[N << 2];
@@ -66,7 +66,7 @@ inline void upd(int p) {
 
 inline void build(int p, int l, int r) {
     if(l == r) {
-        tree[p] = a[l];
+        tree[p] = myb[l];
         siz[p] = 1;
         return;
     }
@@ -115,7 +115,7 @@ signed main() {
     m = read();
 
     for(int i = 1; i <= n; ++i) {
-        a[i] = read();
+        myb[i] = read();
     }
 
     build(1, 1, n);

@@ -2,7 +2,7 @@
 #define int long long
 using namespace std;
 
-int a, b, c;
+int myb, b, c;
 
 inline int read() {
     int x = 0, f = 1;
@@ -41,13 +41,13 @@ inline void solve() {
 
 int main() {
 
-    a = read();
+    myb = read();
     // b = read();
 
-    int s = a * a + 1;
+    int s = myb * myb + 1;
 
-    for(int i = 1; i <= a; ++i) {
-        for(int j = 1; j <= a; ++j) {
+    for(int i = 1; i <= myb; ++i) {
+        for(int j = 1; j <= myb; ++j) {
             if(i == j) {
                 cout << s << " ";
             } else {

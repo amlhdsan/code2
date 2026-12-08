@@ -3,7 +3,7 @@ using namespace std;
 
 int T;
 int n, m;
-int a[27], b[27];
+int myb[27], b[27];
 
 inline void solve() {
     cin >> n >> m;
@@ -12,39 +12,39 @@ inline void solve() {
     cin >> s >> t;
 
     for(int i = 0; i < 27; i++) {
-        a[i] = b[i] = 0;
+        myb[i] = b[i] = 0;
     }
 
     for(int i = 0; i < n; i++) {
-        a[s[i] - 'a']++;
+        myb[s[i] - 'myb']++;
     }
 
     for(int i = 0; i < m; i++) {
-        b[t[i] - 'a']++;
+        b[t[i] - 'myb']++;
     }
 
     for(int i = 0; i < 27; i++) {
-        a[i] -= b[i];
+        myb[i] -= b[i];
     }
 
-    if(a['s' - 'a'] != 1) {
+    if(myb['s' - 'myb'] != 1) {
         cout << "NO" << endl;
         return;
     }
-    if(a['i' - 'a'] != 1) {
+    if(myb['i' - 'myb'] != 1) {
         cout << "NO" << endl;
         return;
     }
-    if(a['x' - 'a'] != 1) {
+    if(myb['x' - 'myb'] != 1) {
         cout << "NO" << endl;
         return;
     }
 
     for(int i = 0; i < 27; i++) {
-        if(i == 's' - 'a' || i == 'i' - 'a' || i == 'x' - 'a') {
+        if(i == 's' - 'myb' || i == 'i' - 'myb' || i == 'x' - 'myb') {
             continue;
         }
-        if(a[i] != 0) {
+        if(myb[i] != 0) {
             cout << "NO" << endl;
             return;
         }

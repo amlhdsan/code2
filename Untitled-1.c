@@ -4,7 +4,7 @@
 
 #define N 100010
 
-int a[N];
+int myb[N];
 
 inline int read() {
     int x = 0, f = 1;
@@ -64,15 +64,15 @@ int main() {
     int n = read();
 
     for(int i = 1; i <= n; ++i) {
-        a[i] = read();
+        myb[i] = read();
     }
 
-    // sort(a + 1, a + n + 1);
-    sdfsort(a + 1, a + n + 1);
+    // sort(myb + 1, myb + n + 1);
+    sdfsort(myb + 1, myb + n + 1);
 
 
     for(int i = 1; i <= n; ++i) {
-        writeln(a[i]);
+        writeln(myb[i]);
     }
 
 

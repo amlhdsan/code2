@@ -3,7 +3,7 @@
 #define N 1000010
 
 using namespace std;
-int a[N];
+int myb[N];
 
 inline int read() {
     int x = 0, f = 1;
@@ -39,7 +39,7 @@ inline void writeln(int x) {
 inline void solve() {
     int n = read();
     for(int i = 1; i <= n; ++i) {
-        a[i] = read();
+        myb[i] = read();
     }
 
     if(n & 1) {
@@ -49,11 +49,11 @@ inline void solve() {
 
     int minn = 1e9, maxn = -1e9;
     for(int i = 1; i <= n; i += 2) {
-        minn = min(minn, a[i]);
+        minn = min(minn, myb[i]);
     }
 
     for(int i = 2; i <= n; i += 2) {
-        maxn = max(maxn, a[i]);
+        maxn = max(maxn, myb[i]);
     }
 
     if(minn > maxn + 1) {

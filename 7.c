@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-int a, b, c;
+int myb, b, c;
 int na, nb, nc;
 int ma, mb, mc;
 int E;
@@ -9,14 +9,14 @@ int a1 = 1000000, a2 = 1000000, a3 = 1000000;
 
 int main() {
 
-    scanf("%d,%d,%d", &a, &b, &c);
+    scanf("%d,%d,%d", &myb, &b, &c);
     scanf("%d,%d,%d", &na, &nb, &nc);
     scanf("%d,%d,%d", &ma, &mb, &mc);
     scanf("%d", &E);
 
     for(int i = -ma; i <= na; ++i) {
         for(int j = -mb; j <= nb; ++j) {
-            int k = E - i * a - j * b;
+            int k = E - i * myb - j * b;
             if(k % c != 0) continue;
             k /= c;
             if(k < -mc || k > nc) continue;
@@ -34,10 +34,10 @@ int main() {
     }
 
     if(a1 > 0) {
-        printf("Buyer pays %d bills of %d yuan.\n", a1, a);
+        printf("Buyer pays %d bills of %d yuan.\n", a1, myb);
     }
     if(a1 < 0) {
-        printf("Seller changed %d bills of %d yuan.\n", -a1, a);
+        printf("Seller changed %d bills of %d yuan.\n", -a1, myb);
     }
     if(a2 > 0) {
         printf("Buyer pays %d bills of %d yuan.\n", a2, b);
